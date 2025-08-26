@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E1E7F-8068-431D-8841-7F0AFC97617B}|captchamanagementsystem\\captchamanagementsystem.csproj|d:\\tools\\project\\assessments\\captchamanagementsystem\\captchamanagementsystem\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BE4E1E7F-8068-431D-8841-7F0AFC97617B}|captchamanagementsystem\\captchamanagementsystem.csproj|solutionrelative:captchamanagementsystem\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012873A-B883-41F9-AA73-E2B08D435275}|TestProject1\\TestProject1.csproj|d:\\tools\\project\\assessments\\captchamanagementsystem\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012873A-B883-41F9-AA73-E2B08D435275}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E1E7F-8068-431D-8841-7F0AFC97617B}|captchamanagementsystem\\captchamanagementsystem.csproj|d:\\tools\\project\\assessments\\captchamanagementsystem\\captchamanagementsystem\\controllers\\captchacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E1E7F-8068-431D-8841-7F0AFC97617B}|captchamanagementsystem\\captchamanagementsystem.csproj|solutionrelative:captchamanagementsystem\\controllers\\captchacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E1E7F-8068-431D-8841-7F0AFC97617B}|captchamanagementsystem\\captchamanagementsystem.csproj|d:\\tools\\project\\assessments\\captchamanagementsystem\\captchamanagementsystem\\model\\captcha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E1E7F-8068-431D-8841-7F0AFC97617B}|captchamanagementsystem\\captchamanagementsystem.csproj|solutionrelative:captchamanagementsystem\\model\\captcha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestProject1\\UnitTest1.cs",
+              "ToolTip": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "TestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:53:45.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\captchamanagementsystem\\Dockerfile",
+              "RelativeDocumentMoniker": "captchamanagementsystem\\Dockerfile",
+              "ToolTip": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\captchamanagementsystem\\Dockerfile",
+              "RelativeToolTip": "captchamanagementsystem\\Dockerfile",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-26T06:43:09.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Captchacontroller.cs",
+              "DocumentMoniker": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\captchamanagementsystem\\Controllers\\Captchacontroller.cs",
+              "RelativeDocumentMoniker": "captchamanagementsystem\\Controllers\\Captchacontroller.cs",
+              "ToolTip": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\captchamanagementsystem\\Controllers\\Captchacontroller.cs",
+              "RelativeToolTip": "captchamanagementsystem\\Controllers\\Captchacontroller.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:35:47.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Captcha.cs",
+              "DocumentMoniker": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\captchamanagementsystem\\Model\\Captcha.cs",
+              "RelativeDocumentMoniker": "captchamanagementsystem\\Model\\Captcha.cs",
+              "ToolTip": "D:\\Tools\\Project\\Assessments\\captchamanagementsystem\\captchamanagementsystem\\Model\\Captcha.cs",
+              "RelativeToolTip": "captchamanagementsystem\\Model\\Captcha.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:31:49.64Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 385,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
